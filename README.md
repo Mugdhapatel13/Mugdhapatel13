@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Mugdha Patel 👋
 
-<!--
-**Mugdhapatel13/Mugdhapatel13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student with strong interest in algorithms and software development.
 
-Here are some ideas to get you started:
+Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Java  
+Python  
+HTML  
+CSS  
+JavaScript  
+MySQL  
+
+Currently Learning
+
+Data Structures and Algorithms  
+Operating Systems  
+Computer Networks  
+
+Projects
+
+Sorting Algorithm Visualizer  
+Zomato Website UI Clone
